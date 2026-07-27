@@ -1,0 +1,20 @@
+ON VISUAL WORKFLOW — LOGO FOLDER
+
+This folder is ONLY for the ON logo mark that appears in the top-left
+of the site navigation. Do not put campaign photos, product shots or
+render stills here — those go in assets/products/ instead.
+
+HOW TO ADD YOUR LOGO
+1. Preferred: save your logo as an SVG named exactly:
+   on-logo.svg
+2. If you only have a raster version, use a transparent PNG at the
+   highest resolution available, named exactly:
+   on-logo.png
+   (the site checks for on-logo.svg first, then falls back to
+   on-logo.png, then falls back to the text mark "ON" if neither
+   file is present)
+3. Do not rename these two filenames unless you also update the
+   references in index.html (search "REPLACE LOGO HERE").
+4. The logo is displayed small and constrained to the navigation bar
+   height automatically — you do not need to pre-crop or resize it,
+   but a tightly-cropped, transparent-background file will look best.

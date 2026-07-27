@@ -1,0 +1,24 @@
+{
+  "project": "ON Visual Workflow",
+  "defaultScene": "scene-01",
+  "scenes": [
+    {
+      "id": "scene-01",
+      "title": "Main Store View",
+      "image": "panorama-01.jpg",
+      "hotspots": []
+    },
+    {
+      "id": "scene-02",
+      "title": "Scene 02",
+      "image": "panorama-02.jpg",
+      "hotspots": []
+    },
+    {
+      "id": "scene-03",
+      "title": "Scene 03",
+      "image": "panorama-03.jpg",
+      "hotspots": []
+    }
+  ]
+}
